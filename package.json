@@ -1,0 +1,30 @@
+{
+  "name": "finnews",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Yahoo Finance News clone with a Robinhood-style UI",
+  "scripts": {
+    "dev": "concurrently -k -n API,WEB -c green,cyan \"node server/dev-server.mjs\" \"vite\"",
+    "dev:api": "node server/dev-server.mjs",
+    "dev:web": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:sources": "node scripts/test-sources.mjs"
+  },
+  "dependencies": {
+    "@extractus/article-extractor": "^8.0.16",
+    "rss-parser": "^3.13.0",
+    "sanitize-html": "^2.17.5"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}
